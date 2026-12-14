@@ -20,7 +20,7 @@ Si tienes activada la copia de seguridad de Android, esta puede incluir esos dat
 
 ### Con quién se comparten
 
-Con nadie. La app no lleva herramientas de publicidad, de análisis ni de seguimiento. Google Play, como tienda, trata sus propios datos (por ejemplo, las descargas o los errores de las apps) según la [política de privacidad de Google](https://policies.google.com/privacy), y puede enseñar al autor informes sobre ellos.
+Con nadie. La app no lleva herramientas de publicidad, de análisis ni de seguimiento. Google Play, como tienda, trata sus propios datos (por ejemplo, las descargas o los errores de las apps) según la [política de privacidad de Google](https://policies.google.com/privacy?hl=es), y puede enseñar al autor informes sobre ellos.
 
 ### Seguridad
 
@@ -32,17 +32,21 @@ Se guardan hasta que los borres. Dentro del juego puedes borrar las estadística
 
 ### Menores
 
-Frontera es un juego para toda la familia y no recoge datos de nadie, tampoco de los menores.
+Frontera es un juego para toda la familia y no recoge datos de nadie, tampoco de los menores. Si eres menor y quieres escribirnos, pide a una persona adulta que lo haga por ti.
+
+### Esta página web
+
+Esta página está alojada en GitHub, que registra la dirección IP de quien la visita por motivos de seguridad ([política de privacidad de GitHub](https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement)). El juego no interviene en eso.
 
 ### Contacto
 
-Para cualquier duda, escribe a [robcreodev+soporte@gmail.com](mailto:robcreodev%2Bsoporte@gmail.com). Si escribes, tu dirección y tu mensaje se usan solo para contestarte, y puedes pedir que se borren.
+Para cualquier duda, escribe a [support.robcreodev@gmail.com](mailto:support.robcreodev@gmail.com). Si escribes, tu dirección y tu mensaje se usan solo para contestarte, y puedes pedir que se borren.
 
 ### Cambios
 
 Si esta política cambia, se publicará en esta misma página con su fecha.
 
-Última actualización: 13 de diciembre de 2026.
+Última actualización: 14 de diciembre de 2026.
 
 ---
 
@@ -64,7 +68,7 @@ Se tes activada a copia de seguranza de Android, esta pode incluír eses datos n
 
 ### Con quen se comparten
 
-Con ninguén. A app non leva ferramentas de publicidade, de análise nin de seguimento. Google Play, como tenda, trata os seus propios datos (por exemplo, as descargas ou os erros das apps) segundo a [política de privacidade de Google](https://policies.google.com/privacy), e pode amosarlle ao autor informes sobre eles.
+Con ninguén. A app non leva ferramentas de publicidade, de análise nin de seguimento. Google Play, como tenda, trata os seus propios datos (por exemplo, as descargas ou os erros das apps) segundo a [política de privacidade de Google](https://policies.google.com/privacy?hl=gl), e pode amosarlle ao autor informes sobre eles.
 
 ### Seguridade
 
@@ -76,17 +80,21 @@ Gárdanse ata que os borres. Dentro do xogo podes borrar as estatísticas e os x
 
 ### Menores
 
-Frontera é un xogo para toda a familia e non recolle datos de ninguén, tampouco dos menores.
+Frontera é un xogo para toda a familia e non recolle datos de ninguén, tampouco dos menores. Se es menor e queres escribirnos, pídelle a unha persoa adulta que o faga por ti.
+
+### Esta páxina web
+
+Esta páxina está aloxada en GitHub, que rexistra o enderezo IP de quen a visita por motivos de seguridade ([política de privacidade de GitHub](https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement), en español). O xogo non intervén niso.
 
 ### Contacto
 
-Para calquera dúbida, escribe a [robcreodev+soporte@gmail.com](mailto:robcreodev%2Bsoporte@gmail.com). Se escribes, o teu enderezo e a túa mensaxe úsanse só para contestarche, e podes pedir que se borren.
+Para calquera dúbida, escribe a [support.robcreodev@gmail.com](mailto:support.robcreodev@gmail.com). Se escribes, o teu enderezo e a túa mensaxe úsanse só para contestarche, e podes pedir que se borren.
 
 ### Cambios
 
 Se esta política cambia, publicarase nesta mesma páxina coa súa data.
 
-Última actualización: 13 de decembro de 2026.
+Última actualización: 14 de decembro de 2026.
 
 ---
 
@@ -108,7 +116,7 @@ If Android backup is turned on, it may include this data in your Google account,
 
 ### Who it is shared with
 
-Nobody. The app contains no advertising, analytics or tracking tools. Google Play, as the store, handles its own data (for example, app downloads or errors) under [Google’s privacy policy](https://policies.google.com/privacy), and may show the author reports about it.
+Nobody. The app contains no advertising, analytics or tracking tools. Google Play, as the store, handles its own data (for example, app downloads or errors) under [Google’s privacy policy](https://policies.google.com/privacy?hl=en), and may show the author reports about it.
 
 ### Security
 
@@ -120,14 +128,18 @@ It is kept until you delete it. Inside the game you can delete statistics and pl
 
 ### Children
 
-Frontera is a game for the whole family and collects no data from anyone, including children.
+Frontera is a game for the whole family and collects no data from anyone, including children. If you are a child and want to write to us, ask an adult to do it for you.
+
+### This web page
+
+This page is hosted on GitHub, which logs the IP address of its visitors for security purposes ([GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)). The game plays no part in this.
 
 ### Contact
 
-If you have any questions, write to [robcreodev+soporte@gmail.com](mailto:robcreodev%2Bsoporte@gmail.com). If you write, your address and message are used only to reply to you, and you can ask for them to be deleted.
+If you have any questions, write to [support.robcreodev@gmail.com](mailto:support.robcreodev@gmail.com). If you write, your address and message are used only to reply to you, and you can ask for them to be deleted.
 
 ### Changes
 
 If this policy changes, the new version will be published on this same page with its date.
 
-Last updated: 13 December 2026.
+Last updated: 14 December 2026.

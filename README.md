@@ -4,4 +4,4 @@ Políticas de privacidad de las apps de Roberto Creo · Políticas de privacidad
 
 - [Frontera: dados y fortalezas](frontera.md)
 
-Contacto · Contact: [robcreodev+soporte@gmail.com](mailto:robcreodev%2Bsoporte@gmail.com)
+Contacto · Contact: [support.robcreodev@gmail.com](mailto:support.robcreodev@gmail.com)
